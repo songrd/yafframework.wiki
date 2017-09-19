@@ -18,7 +18,7 @@ b.配置文件详细说明
     protocol = http
     ; 端口
     port = 80
-    ; cURL允许执行的最长毫秒数
+    ; CURL允许执行的最长毫秒数
     default_timeout_ms = 500
     ; 尝试连接等待的时间，以毫秒为单位。如果设置为0，则无限等待
     default_connect_timeout_ms  =  2000
@@ -80,7 +80,7 @@ b.配置文件详细说明
     // 创建一个新的service客户端
     $client = new Comm_Service_Client();
     // 设置公用的timeout参数，当前对象每个请求都使用该参数
-    $client->setopt(array('timeout'=>1200));
+    $client->setopt(array('timeout_ms'=>1200));
     
     // 第一个请求
     $client->call('baidumap', 'geocoder/v2/', $getParams, 'info', $opt, $header);
